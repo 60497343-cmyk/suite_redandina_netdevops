@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+*.log
+!logs/auditoria_noc.log
+venv/
+.venv/
+env/
